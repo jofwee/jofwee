@@ -3,7 +3,7 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/jeoffrey-delos-reyes-666744270/"><strong>LinkedIn</strong></a>
   ·
-  <strong>Discord</strong> · <code>jofwee</code>
+  <a href="https://jofwee.vercel.app/"><strong>Portfolio</strong></a>
 </p>
 
 [![Python, TypeScript, React, Next.js, HTML, CSS, Supabase, PostgreSQL, SQLite, PyTorch, Git, and GitHub Actions](assets/stack.svg)](https://skillicons.dev)
